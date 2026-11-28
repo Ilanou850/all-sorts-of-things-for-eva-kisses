@@ -1,0 +1,104 @@
+[
+  {
+    "productId": "samsung-freestyle",
+    "selectedConfiguration": "Generation and configuration to choose.",
+    "originalImageSource": null,
+    "sourceUrl": null,
+    "manufacturerUrl": "https://www.samsung.com/fr/",
+    "shoppingUrl": "https://www.amazon.fr/s?k=Samsung+The+Freestyle",
+    "usage": "No third-party product image distributed.",
+    "editingMethod": null,
+    "outputFile": null,
+    "verificationStatus": "Official and retail sites unavailable through the cloud network. Product photo and image rights pending.",
+    "priceBasis": "User-supplied indicative budget",
+    "shoppingStatus": "User-supplied retailer search, live verification pending",
+    "editorialArtwork": {
+      "outputFile": "assets/editorial/projected-light.webp",
+      "source": "Original AI-generated editorial material study",
+      "description": "A beam of light across a plaster wall.",
+      "usage": "Decorative texture; no branded product or selected configuration is represented.",
+      "editingMethod": "Individually extracted from an art-directed sheet, inset crop to eliminate adjacent panel seams, WebP export.",
+      "verificationStatus": "Visually inspected for subject, palette, seams and absence of branding."
+    }
+  },
+  {
+    "productId": "marshall-acton-iii",
+    "selectedConfiguration": "Acton III. Cream is a possibility.",
+    "originalImageSource": null,
+    "sourceUrl": null,
+    "manufacturerUrl": "https://www.marshall.com/",
+    "shoppingUrl": "https://www.amazon.fr/s?k=Marshall+Acton+III+cream",
+    "usage": "No third-party product image distributed.",
+    "editingMethod": null,
+    "outputFile": null,
+    "verificationStatus": "Official and retail sites unavailable through the cloud network. Product photo and image rights pending.",
+    "priceBasis": "User-supplied indicative budget",
+    "shoppingStatus": "User-supplied retailer search, live verification pending",
+    "editorialArtwork": {
+      "outputFile": "assets/editorial/woven-linen.webp",
+      "source": "Original AI-generated editorial material study",
+      "description": "A close view of cream woven threads.",
+      "usage": "Decorative texture; no branded product or selected configuration is represented.",
+      "editingMethod": "Individually extracted from an art-directed sheet, inset crop to eliminate adjacent panel seams, WebP export.",
+      "verificationStatus": "Visually inspected for subject, palette, seams and absence of branding."
+    }
+  },
+  {
+    "productId": "minimalist-bedding",
+    "selectedConfiguration": "Illustrative linen scene. Brand, fabric, dimensions and colour are open.",
+    "originalImageSource": "Original generated unbranded lifestyle illustration",
+    "sourceUrl": null,
+    "manufacturerUrl": "https://teklafabrics.com/",
+    "shoppingUrl": "https://teklafabrics.com/",
+    "usage": "Illustrative of minimalist linen only. No named manufacturer or SKU is depicted.",
+    "editingMethod": "Created a portrait linen scene. Downsampled to 960 px wide, removed metadata and exported as WebP.",
+    "outputFile": "assets/products/minimalist-bedding.webp",
+    "verificationStatus": "Visually inspected for clean framing, fabric detail and absence of branding; intentionally opaque lifestyle composition.",
+    "priceBasis": "User-supplied indicative budget",
+    "shoppingStatus": "Manufacturer store, live verification pending"
+  },
+  {
+    "productId": "philips-smartsleep",
+    "selectedConfiguration": "Exact SmartSleep model to choose.",
+    "originalImageSource": null,
+    "sourceUrl": null,
+    "manufacturerUrl": "https://www.philips.fr/",
+    "shoppingUrl": "https://www.amazon.fr/s?k=Philips+SmartSleep+reveil+lumiere",
+    "usage": "No third-party product image distributed.",
+    "editingMethod": null,
+    "outputFile": null,
+    "verificationStatus": "Official and retail sites unavailable through the cloud network. Product photo and image rights pending.",
+    "priceBasis": "User-supplied indicative budget",
+    "shoppingStatus": "User-supplied retailer search, live verification pending",
+    "editorialArtwork": {
+      "outputFile": "assets/editorial/fluted-sunrise.webp",
+      "source": "Original AI-generated editorial material study",
+      "description": "Soft morning light through fluted glass.",
+      "usage": "Decorative texture; no branded product or selected configuration is represented.",
+      "editingMethod": "Individually extracted from an art-directed sheet, inset crop to eliminate adjacent panel seams, WebP export.",
+      "verificationStatus": "Visually inspected for subject, palette, seams and absence of branding."
+    }
+  },
+  {
+    "productId": "riedel-cocktail-glasses",
+    "selectedConfiguration": "Glass shape, range and set size are open.",
+    "originalImageSource": null,
+    "sourceUrl": null,
+    "manufacturerUrl": "https://www.riedel.com/",
+    "shoppingUrl": "https://www.amazon.fr/s?k=Riedel+cocktail+glasses",
+    "usage": "No third-party product image distributed.",
+    "editingMethod": null,
+    "outputFile": null,
+    "verificationStatus": "Official and retail sites unavailable through the cloud network. Product photo and image rights pending.",
+    "priceBasis": "User-supplied indicative budget",
+    "shoppingStatus": "User-supplied retailer search, live verification pending",
+    "editorialArtwork": {
+      "outputFile": "assets/editorial/crystal-rim.webp",
+      "source": "Original AI-generated editorial material study",
+      "description": "A detail of light catching a curved glass rim.",
+      "usage": "Decorative texture; no branded product or selected configuration is represented.",
+      "editingMethod": "Individually extracted from an art-directed sheet, inset crop to eliminate adjacent panel seams, WebP export.",
+      "verificationStatus": "Visually inspected for subject, palette, seams and absence of branding."
+    }
+  }
+]

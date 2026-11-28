@@ -1,0 +1,82 @@
+[
+  {
+    "id": "dyson-airstrait",
+    "url": "https://www.amazon.fr/s?k=Dyson+Airstrait",
+    "result": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "id": "currentbody-led-mask",
+    "url": "https://www.amazon.fr/s?k=CurrentBody+Skin+LED+masque+visage",
+    "result": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "id": "dyson-airwrap",
+    "url": "https://www.amazon.fr/s?k=Dyson+Airwrap",
+    "result": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "id": "simplehuman-mirror",
+    "url": "https://www.amazon.fr/s?k=Simplehuman+sensor+mirror",
+    "result": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "id": "spa-day",
+    "url": "https://www.amazon.fr/s?k=coffret+cadeau+journ%C3%A9e+spa",
+    "result": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "id": "samsung-freestyle",
+    "url": "https://www.amazon.fr/s?k=Samsung+The+Freestyle",
+    "result": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "id": "marshall-acton-iii",
+    "url": "https://www.amazon.fr/s?k=Marshall+Acton+III+cream",
+    "result": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "id": "minimalist-bedding",
+    "url": "https://teklafabrics.com/",
+    "result": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "id": "philips-smartsleep",
+    "url": "https://www.amazon.fr/s?k=Philips+SmartSleep+reveil+lumiere",
+    "result": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "id": "riedel-cocktail-glasses",
+    "url": "https://www.amazon.fr/s?k=Riedel+cocktail+glasses",
+    "result": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "id": "polene-numero-dix",
+    "url": "https://www.polene-paris.com/",
+    "result": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "id": "leather-passport-holder",
+    "url": "https://www.etsy.com/fr/search?q=porte+passeport+cuir+personnalis%C3%A9",
+    "result": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "id": "rimowa-essential-cabin",
+    "url": "https://www.rimowa.com/fr/fr/",
+    "result": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "id": "personalised-fine-jewellery",
+    "url": "https://www.etsy.com/fr/search?q=bijou+joaillerie+personnalis%C3%A9+or+argent",
+    "result": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "id": "twelve-south-curve-flex",
+    "url": "https://www.twelvesouth.com/products/curve-flex",
+    "result": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "id": "satin-silk-dressing-gown",
+    "url": "https://www.amazon.fr/s?k=peignoir+femme+soie+ou+satin",
+    "result": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  }
+]

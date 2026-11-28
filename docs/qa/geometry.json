@@ -1,0 +1,77 @@
+[
+  {
+    "viewport": [
+      375,
+      812
+    ],
+    "panelWidthPct": 91,
+    "titleWidthError": 0,
+    "columnWidthError": 0,
+    "tallLeftShare": 0.706,
+    "tallRightShare": 0.706,
+    "headingGap": 6,
+    "chipRowTops": [
+      358
+    ]
+  },
+  {
+    "viewport": [
+      390,
+      844
+    ],
+    "panelWidthPct": 91,
+    "titleWidthError": 0,
+    "columnWidthError": 0.015625,
+    "tallLeftShare": 0.706,
+    "tallRightShare": 0.706,
+    "headingGap": 6,
+    "chipRowTops": [
+      358
+    ]
+  },
+  {
+    "viewport": [
+      430,
+      932
+    ],
+    "panelWidthPct": 91,
+    "titleWidthError": 0,
+    "columnWidthError": 0.015625,
+    "tallLeftShare": 0.705,
+    "tallRightShare": 0.705,
+    "headingGap": 6,
+    "chipRowTops": [
+      358
+    ]
+  },
+  {
+    "viewport": [
+      820,
+      1180
+    ],
+    "panelWidthPct": 91,
+    "titleWidthError": 0,
+    "columnWidthError": 0,
+    "tallLeftShare": 0.707,
+    "tallRightShare": 0.707,
+    "headingGap": 6,
+    "chipRowTops": [
+      418
+    ]
+  },
+  {
+    "viewport": [
+      1440,
+      900
+    ],
+    "panelWidthPct": 80.56,
+    "titleWidthError": 0,
+    "columnWidthError": 0,
+    "tallLeftShare": 0.705,
+    "tallRightShare": 0.705,
+    "headingGap": 6,
+    "chipRowTops": [
+      418
+    ]
+  }
+]

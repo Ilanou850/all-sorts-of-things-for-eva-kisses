@@ -1,0 +1,6 @@
+[
+  {"id":"beauty","name":"Beauty & Self-care","shortName":"Beauty","icon":"sparkles","file":"beauty.json"},
+  {"id":"home","name":"Home & Everyday Luxury","shortName":"Home","icon":"home","file":"home.json"},
+  {"id":"travel","name":"Travel & Designer Pieces","shortName":"Travel","icon":"bag","file":"travel.json"},
+  {"id":"comfort","name":"Personal Comfort & Accessories","shortName":"Comfort","icon":"comfort","file":"comfort.json"}
+]

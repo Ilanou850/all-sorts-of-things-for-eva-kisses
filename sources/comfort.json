@@ -1,0 +1,33 @@
+[
+  {
+    "id": "twelve-south-curve-flex",
+    "selectedConfiguration": "Curve Flex adjustable stand, finish open.",
+    "referenceUrl": "https://www.twelvesouth.com/products/curve-flex",
+    "sourceUrl": null,
+    "originalImageSource": null,
+    "outputFile": null,
+    "editingMethod": null,
+    "usageConsiderations": "Identify the photographer or rights holder and confirm permission for redistribution before adding a photograph.",
+    "verificationStatus": "Awaiting a permitted and verified photograph. Retailer HTTPS access was blocked by the environment proxy.",
+    "priceVerification": "Unverified indicative price supplied in the brief. Stock unknown.",
+    "editorial": {
+      "outputFile": "assets/editorial/brushed-aluminium.webp",
+      "source": "Original AI-generated material study for this wishlist",
+      "alt": "Material study of brushed aluminium sheets in directional light.",
+      "editingMethod": "Cropped individual study from source spread, inset four pixels at each edge to remove adjacent studies, exported as WebP.",
+      "verificationStatus": "Visually inspected. No product appears in this illustration."
+    }
+  },
+  {
+    "id": "satin-silk-dressing-gown",
+    "selectedConfiguration": "Product search only. No material, size, maker or colour selected.",
+    "referenceUrl": "https://www.amazon.fr/s?k=peignoir+femme+soie+ou+satin",
+    "sourceUrl": null,
+    "originalImageSource": "Original AI-generated illustration for this wishlist",
+    "outputFile": "assets/products/satin-silk-dressing-gown.webp",
+    "editingMethod": "Isolated from original transparent RGBA sheet, alpha bounded individually, trimmed with a small antialiasing margin, exported to transparent WebP.",
+    "usageConsiderations": "Unbranded concept illustration. Do not treat as a retailer photograph or claim that its colour or design was selected.",
+    "verificationStatus": "Inspected on a champagne ground. Illustrative style only, no retailer model or selected finish represented.",
+    "priceVerification": "Unverified indicative price supplied in the brief. Stock unknown."
+  }
+]

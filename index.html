@@ -1,23 +1,49 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>For Eva</title>
-    <style>
-      body {
-        display: grid;
-        min-height: 100svh;
-        margin: 0;
-        place-items: center;
-        background: #fff4f3;
-        color: #762642;
-        font-family: Georgia, serif;
-      }
-      h1 { font-size: clamp(3rem, 10vw, 7rem); font-weight: normal; }
-    </style>
-  </head>
-  <body>
-    <main><h1>For Eva &#9829;</h1></main>
-  </body>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#faf7f1">
+  <meta name="description" content="A few lovely things I have had my eye on. Explore Eva’s personal wishlist.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="My Wishlist">
+  <meta property="og:description" content="A few lovely things I have had my eye on.">
+  <meta property="og:image" content="/assets/social.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="My Wishlist in champagne and pearl with a ceramic dish on silk.">
+  <meta name="twitter:card" content="summary_large_image">
+  <!--production-url-->
+  <title>My Wishlist</title>
+  <link rel="icon" type="image/svg+xml" href="/assets/bookmark.svg">
+  <link rel="preload" href="/assets/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/editorial/still-life.webp" as="image">
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <a href="#collections" class="skip">Skip to collections</a>
+  <header class="masthead wrap">
+    <a href="/" class="wordmark" aria-label="Eva’s wishlist, home"><span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 4.7c0-.7.5-1.2 1.2-1.2h7.6c.7 0 1.2.5 1.2 1.2v15l-5-3.5-5 3.5z"/></svg></span>Eva’s wishlist</a>
+    <button class="share glass" type="button" id="share"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 14V3m-4 4 4-4 4 4M7 10H5v10h14V10h-2"/></svg><span>Share list</span></button>
+  </header>
+  <main class="wrap">
+    <section class="hero" aria-labelledby="wishlist-title">
+      <div class="hero-photo"></div>
+      <div class="hero-content">
+        <h1 id="wishlist-title">My Wishlist</h1>
+        <p class="intro glass">A few lovely things I have had my eye on.</p>
+      </div>
+      <a class="hero-down glass" href="#collections" aria-label="Explore the collections"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v15m-6-6 6 6 6-6"/></svg></a>
+    </section>
+    <section id="collections" aria-labelledby="browse-title">
+      <div class="browse"><h2 id="browse-title">Collections</h2><div class="filters" role="group" aria-label="Filter collections" id="filters"></div></div>
+      <div id="catalogue" aria-busy="true"></div>
+    </section>
+  </main>
+  <dialog id="gallery"></dialog>
+  <dialog id="share-dialog" class="share-dialog"><h2>Share this wishlist</h2><label for="share-url">Wishlist link</label><input id="share-url" readonly><div><button type="button" id="manual-copy">Copy link</button><button type="button" id="dismiss-share">Done</button></div></dialog>
+  <p id="feedback" role="status" aria-live="polite"></p>
+  <noscript><p>Enable JavaScript to browse the collections.</p></noscript>
+</body>
 </html>
