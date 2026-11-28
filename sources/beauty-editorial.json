@@ -1,0 +1,34 @@
+[
+  {
+    "id": "dyson-airstrait",
+    "output": "assets/editorial/dyson-airstrait-study.webp",
+    "source": "Original generated editorial artwork",
+    "editing": "Individually cropped from an art-directed 2 \u00d7 2 material sheet, inset to remove neighbouring pixels and encoded as WebP.",
+    "role": "Material detail only. Exact branded photograph outstanding.",
+    "verified": "Inspected contact sheet and framing."
+  },
+  {
+    "id": "dyson-airwrap",
+    "output": "assets/editorial/dyson-airwrap-study.webp",
+    "source": "Original generated editorial artwork",
+    "editing": "Individually cropped from an art-directed 2 \u00d7 2 material sheet, inset to remove neighbouring pixels and encoded as WebP.",
+    "role": "Material detail only. Exact branded photograph outstanding.",
+    "verified": "Inspected contact sheet and framing."
+  },
+  {
+    "id": "currentbody-led-mask",
+    "output": "assets/editorial/currentbody-led-mask-study.webp",
+    "source": "Original generated editorial artwork",
+    "editing": "Individually cropped from an art-directed 2 \u00d7 2 material sheet, inset to remove neighbouring pixels and encoded as WebP.",
+    "role": "Material detail only. Exact branded photograph outstanding.",
+    "verified": "Inspected contact sheet and framing."
+  },
+  {
+    "id": "simplehuman-mirror",
+    "output": "assets/editorial/simplehuman-mirror-study.webp",
+    "source": "Original generated editorial artwork",
+    "editing": "Individually cropped from an art-directed 2 \u00d7 2 material sheet, inset to remove neighbouring pixels and encoded as WebP.",
+    "role": "Material detail only. Exact branded photograph outstanding.",
+    "verified": "Inspected contact sheet and framing."
+  }
+]

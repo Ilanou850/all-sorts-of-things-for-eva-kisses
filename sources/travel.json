@@ -1,0 +1,64 @@
+[
+  {
+    "id": "polene-numero-dix",
+    "selectedConfiguration": "Polène Numéro Dix, colour and finish open.",
+    "referenceUrl": "https://www.polene-paris.com/",
+    "sourceUrl": null,
+    "originalImageSource": null,
+    "outputFile": null,
+    "editingMethod": null,
+    "usageConsiderations": "Identify the photographer or rights holder and confirm permission for redistribution before adding a photograph.",
+    "verificationStatus": "Awaiting a permitted and verified photograph. Retailer HTTPS access was blocked by the environment proxy.",
+    "priceVerification": "Unverified indicative price supplied in the brief. Stock unknown.",
+    "editorial": {
+      "outputFile": "assets/editorial/supple-taupe-leather.webp",
+      "source": "Original AI-generated material study for this wishlist",
+      "alt": "Material study of taupe leather in soft folds.",
+      "editingMethod": "Cropped individual study from source spread, inset four pixels at each edge to remove adjacent studies, exported as WebP.",
+      "verificationStatus": "Visually inspected. No product appears in this illustration."
+    }
+  },
+  {
+    "id": "leather-passport-holder",
+    "selectedConfiguration": "Product search only. No maker or inscription selected.",
+    "referenceUrl": "https://www.etsy.com/fr/search?q=porte+passeport+cuir+personnalis%C3%A9",
+    "sourceUrl": null,
+    "originalImageSource": "Original AI-generated illustration for this wishlist",
+    "outputFile": "assets/products/leather-passport-holder.webp",
+    "editingMethod": "Isolated from original transparent RGBA sheet, alpha bounded individually, trimmed with a small antialiasing margin, exported to transparent WebP.",
+    "usageConsiderations": "Unbranded concept illustration. Do not treat as a retailer photograph or claim that its colour or design was selected.",
+    "verificationStatus": "Inspected on a champagne ground. Illustrative style only, no retailer model or selected finish represented.",
+    "priceVerification": "Unverified indicative price supplied in the brief. Stock unknown."
+  },
+  {
+    "id": "rimowa-essential-cabin",
+    "selectedConfiguration": "Essential Cabin, colour open. Cabin S and Cabin Plus are different models.",
+    "referenceUrl": "https://www.rimowa.com/fr/fr/",
+    "sourceUrl": null,
+    "originalImageSource": null,
+    "outputFile": null,
+    "editingMethod": null,
+    "usageConsiderations": "Identify the photographer or rights holder and confirm permission for redistribution before adding a photograph.",
+    "verificationStatus": "Awaiting a permitted and verified photograph. Retailer HTTPS access was blocked by the environment proxy.",
+    "priceVerification": "Unverified indicative price supplied in the brief. Stock unknown.",
+    "editorial": {
+      "outputFile": "assets/editorial/pearl-polycarbonate.webp",
+      "source": "Original AI-generated material study for this wishlist",
+      "alt": "Material study of vertically fluted pearl polycarbonate.",
+      "editingMethod": "Cropped individual study from source spread, inset four pixels at each edge to remove adjacent studies, exported as WebP.",
+      "verificationStatus": "Visually inspected. No product appears in this illustration."
+    }
+  },
+  {
+    "id": "personalised-fine-jewellery",
+    "selectedConfiguration": "Product search only. No design, metal, engraving or size selected.",
+    "referenceUrl": "https://www.etsy.com/fr/search?q=bijou+joaillerie+personnalis%C3%A9+or+argent",
+    "sourceUrl": null,
+    "originalImageSource": "Original AI-generated illustration for this wishlist",
+    "outputFile": "assets/products/personalised-fine-jewellery.webp",
+    "editingMethod": "Isolated from original transparent RGBA sheet, alpha bounded individually, trimmed with a small antialiasing margin, exported to transparent WebP.",
+    "usageConsiderations": "Unbranded concept illustration. Do not treat as a retailer photograph or claim that its colour or design was selected.",
+    "verificationStatus": "Inspected on a champagne ground. Illustrative style only, no retailer model or selected finish represented.",
+    "priceVerification": "Unverified indicative price supplied in the brief. Stock unknown."
+  }
+]

@@ -1,0 +1,85 @@
+{
+  "engine": "Chromium 156.0.8078.79",
+  "checks": [
+    {
+      "viewport": [
+        375,
+        812
+      ],
+      "productsOpened": {
+        "beauty": 5,
+        "home": 5,
+        "travel": 4,
+        "comfort": 2
+      },
+      "homeOverflow": 0,
+      "result": "passed"
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "productsOpened": {
+        "beauty": 5,
+        "home": 5,
+        "travel": 4,
+        "comfort": 2
+      },
+      "homeOverflow": 0,
+      "result": "passed"
+    },
+    {
+      "viewport": [
+        430,
+        932
+      ],
+      "productsOpened": {
+        "beauty": 5,
+        "home": 5,
+        "travel": 4,
+        "comfort": 2
+      },
+      "homeOverflow": 0,
+      "result": "passed"
+    },
+    {
+      "viewport": [
+        820,
+        1180
+      ],
+      "productsOpened": {
+        "beauty": 5,
+        "home": 5,
+        "travel": 4,
+        "comfort": 2
+      },
+      "homeOverflow": 0,
+      "result": "passed"
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "productsOpened": {
+        "beauty": 5,
+        "home": 5,
+        "travel": 4,
+        "comfort": 2
+      },
+      "homeOverflow": 0,
+      "result": "passed"
+    },
+    {
+      "capturedTransitionFrames": 84,
+      "elapsedSeconds": 2.09
+    },
+    {
+      "historyOrientationRapidTapsReducedMotion": "passed",
+      "shareBranchesSimulated": "passed",
+      "socialPreviewLocal": "passed"
+    }
+  ],
+  "failures": []
+}

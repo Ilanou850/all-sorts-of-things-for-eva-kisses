@@ -1,0 +1,69 @@
+[
+  {
+    "id": "dyson-airstrait",
+    "selectedConfiguration": "Colour to be chosen.",
+    "referenceUrl": "https://www.dyson.fr/",
+    "sourceUrl": null,
+    "originalImageSource": null,
+    "outputFile": null,
+    "editingMethod": null,
+    "usageConsiderations": "Awaiting a suitable product photograph with identifiable provenance and usage terms.",
+    "verificationStatus": "No verified photograph yet. Official retailer and media requests were refused by the network proxy.",
+    "priceVerification": "Indicative amount from the brief; current price and availability unverified."
+  },
+  {
+    "id": "currentbody-led-mask",
+    "selectedConfiguration": "Generation to be chosen.",
+    "referenceUrl": "https://www.currentbody.fr/",
+    "sourceUrl": null,
+    "originalImageSource": null,
+    "outputFile": null,
+    "editingMethod": null,
+    "usageConsiderations": "Awaiting a suitable product photograph with identifiable provenance and usage terms.",
+    "verificationStatus": "No verified photograph yet. Official retailer and media requests were refused by the network proxy.",
+    "priceVerification": "Indicative amount from the brief; current price and availability unverified."
+  },
+  {
+    "id": "dyson-airwrap",
+    "selectedConfiguration": "Generation, attachments and colour to be chosen.",
+    "referenceUrl": "https://www.dyson.fr/",
+    "sourceUrl": null,
+    "originalImageSource": null,
+    "outputFile": null,
+    "editingMethod": null,
+    "usageConsiderations": "Awaiting a suitable product photograph with identifiable provenance and usage terms.",
+    "verificationStatus": "No verified photograph yet. Official retailer and media requests were refused by the network proxy.",
+    "priceVerification": "Indicative amount from the brief; current price and availability unverified."
+  },
+  {
+    "id": "simplehuman-mirror",
+    "selectedConfiguration": "Size, magnification and finish to be chosen.",
+    "referenceUrl": "https://www.simplehuman.com/",
+    "sourceUrl": null,
+    "originalImageSource": null,
+    "outputFile": null,
+    "editingMethod": null,
+    "usageConsiderations": "Awaiting a suitable product photograph with identifiable provenance and usage terms.",
+    "verificationStatus": "No verified photograph yet. Official retailer and media requests were refused by the network proxy.",
+    "priceVerification": "Indicative amount from the brief; current price and availability unverified.",
+    "candidateSource": {
+      "identifiedModel": "Simplehuman Sensor Mirror ST3007. Illustrative configuration only.",
+      "sourceUrl": "https://github.com/fcc-ea-mirror/2AF9Q/blob/master/2AF9Q-ST3007/4c44dba823abd47b7fc9021cd90a97de/2943954.pdf",
+      "mediaReference": "FCC ID 2AF9Q-ST3007, external photos exhibit 2943954, photo 2.",
+      "editingMethod": "Extracted the original 1050 × 788 JPEG. Hand-traced the mirror and base at 4× resolution, refined blue edge fringe, feathered the outline, inspected against a light and a dark background and exported a trimmed 476 × 668 transparent WebP.",
+      "releaseStatus": "Private review asset. Public reproduction rights for the submitted test photograph have not been established."
+    }
+  },
+  {
+    "id": "spa-day",
+    "selectedConfiguration": "The scene is illustrative. Location and voucher to be chosen.",
+    "referenceUrl": "https://www.amazon.fr/s?k=coffret+cadeau+journ%C3%A9e+spa",
+    "sourceUrl": null,
+    "originalImageSource": "Original, AI-generated illustrative spa interior. No selected venue.",
+    "outputFile": "assets/products/spa-day.webp",
+    "editingMethod": "Resized to 1280 pixels on the long edge and encoded in sRGB WebP. Retained pool and towels in a landscape crop. Inspected the final export.",
+    "usageConsiderations": "An illustrative lifestyle scene created for this wishlist. Do not present as an actual venue.",
+    "verificationStatus": "Illustration visually inspected. No venue selected.",
+    "priceVerification": "Indicative amount from the brief; current price and availability unverified."
+  }
+]

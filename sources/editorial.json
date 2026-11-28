@@ -1,0 +1,16 @@
+[
+  {
+    "output":"assets/editorial/still-life.webp",
+    "source":"Original generated editorial still life for Eva’s wishlist",
+    "subject":"An unbranded ceramic dish, earrings, a glass perfume bottle and folded silk",
+    "purpose":"Atmospheric homepage cover; objects in the scene are styling props",
+    "editing":"Resized and encoded as a local WebP; separate mobile and desktop crops are applied in the hero",
+    "verification":"Inspected the source scene, rendered hero and multiple phone and desktop screenshots"
+  },
+  {
+    "output":"assets/social.jpg",
+    "source":"assets/editorial/still-life.webp",
+    "editing":"1200 by 630 sharing crop, a gradient for text contrast, title and exact wishlist introduction",
+    "verification":"Visually inspected the final export and tested its local metadata reference"
+  }
+]

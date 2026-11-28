@@ -1,0 +1,59 @@
+[
+  {
+    "id": "twelve-south-curve-flex",
+    "category": "comfort",
+    "name": "Twelve South Curve Flex",
+    "description": "An adjustable MacBook stand for a comfortable workspace.",
+    "indicativePrice": 100,
+    "currency": "EUR",
+    "interest": "Wanted",
+    "status": "Confirmed",
+    "featured": true,
+    "preferredTileSize": "adaptive",
+    "imageAsset": null,
+    "primaryShoppingUrl": "https://www.twelvesouth.com/products/curve-flex",
+    "linkLabel": "View Curve Flex",
+    "notes": "Colour to be chosen.",
+    "verificationStatus": "Indicative price. Retailer access restricted during verification.",
+    "imageRendering": {
+      "scale": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "padding": 8,
+      "shadowOpacity": 0.12,
+      "shadowBlur": 8
+    },
+    "alternativeShoppingUrl": "https://www.amazon.fr/s?k=Twelve+South+Curve+Flex",
+    "editorialAsset": "assets/editorial/brushed-aluminium.webp",
+    "editorialAlt": "Material study of brushed aluminium sheets in directional light.",
+    "editorialCaption": "Material study"
+  },
+  {
+    "id": "satin-silk-dressing-gown",
+    "category": "comfort",
+    "name": "Satin or Silk Dressing Gown",
+    "description": "A soft dressing gown for quiet evenings and unhurried mornings.",
+    "indicativePrice": 150,
+    "currency": "EUR",
+    "interest": "Favourite",
+    "status": "Confirmed",
+    "featured": true,
+    "preferredTileSize": "adaptive",
+    "imageAsset": "assets/products/satin-silk-dressing-gown.webp",
+    "primaryShoppingUrl": "https://www.amazon.fr/s?k=peignoir+femme+soie+ou+satin",
+    "linkLabel": "Browse dressing gowns",
+    "notes": "Brand, fabric, colour and size to be chosen. Image shows an illustrative style.",
+    "verificationStatus": "Indicative price. Retailer access restricted during verification.",
+    "imageRendering": {
+      "scale": 1.0,
+      "offsetX": 0,
+      "offsetY": 0,
+      "padding": 5,
+      "shadowOpacity": 0.13,
+      "shadowBlur": 8
+    },
+    "imageKind": "illustration",
+    "imageCaption": "Illustrative style",
+    "imageAlt": "Unbranded ivory wrap dressing gown — illustrative style only."
+  }
+]

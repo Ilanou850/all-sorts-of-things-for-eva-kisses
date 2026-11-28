@@ -1,0 +1,42 @@
+{
+  "tool": "axe-core 4.14.1",
+  "engine": "Chromium",
+  "viewport": "390x844",
+  "findings": {
+    "home": {
+      "passes": 23,
+      "violations": [],
+      "manual": [
+        "color-contrast"
+      ]
+    },
+    "beauty": {
+      "passes": 25,
+      "violations": [],
+      "manual": [
+        "color-contrast"
+      ]
+    },
+    "home-collection": {
+      "passes": 24,
+      "violations": [],
+      "manual": [
+        "color-contrast"
+      ]
+    },
+    "travel": {
+      "passes": 24,
+      "violations": [],
+      "manual": [
+        "color-contrast"
+      ]
+    },
+    "comfort": {
+      "passes": 24,
+      "violations": [],
+      "manual": [
+        "color-contrast"
+      ]
+    }
+  }
+}
